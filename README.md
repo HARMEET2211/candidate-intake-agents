@@ -5,7 +5,7 @@ An HR intake flow built in **UiPath Studio Web** with **Maestro**. Five AI agent
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Newest Gmail message] --> B[Download attachment]
     B --> C[Data Extraction Agent]
     C --> D[Mandatory Field Validation Agent]
