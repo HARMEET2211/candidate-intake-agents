@@ -34,9 +34,7 @@ flowchart TD
 
 UiPath Studio Web · Maestro · UiPath agents · MCP · Supabase · Gmail (Integration Service)
 
-## Presented at
-
-I was a speaker at the UiPath Community Delhi NCR session [Connecting Ecosystems: Remote MCP, Supabase & Maestro](https://community.uipath.com/events/details/uipath-delhi-ncr-presents-session-55-connecting-ecosystems-remote-mcp-supabase-amp-maestro/) (Session 5 of 5, 25 November 2026), where this flow was the demo use case.
+🎤 I demoed this flow at a UiPath Community session.
 
 ## About this repo
 
